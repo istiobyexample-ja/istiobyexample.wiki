@@ -22,11 +22,11 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 ## 仕様メモ
 
 - Hugoを使った静的ページをgithub-pagesで公開している
-    - gh-pagesはあるが使われていない模様
-- `./docs`以下がgithub-pagesで公開される内容
-    - `hugo -t hugo-notepadium`でビルド
+    - `hugo -t hugo-notepadium`にて静的ページをビルド
     - `--minify`付与でコンパクション
     - `--enableGitInfo`付与でlastmodがcommit時の時刻となる
+- `./docs`以下がgithub-pagesで公開される内容
+    - gh-pagesはあるが使われていない模様
 - `./config.toml`がサイト設定
 - `./content`以下が記事
 - `layout`や`assets`のファイルが`theme`にoverrideされる
