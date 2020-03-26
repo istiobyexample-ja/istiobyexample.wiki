@@ -5,7 +5,7 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 ## 前準備
 
 - Hugo > 0.60
-    - `sudo snap install hugo`や`sudo apt install hugo`
+    - `sudo snap install hugo`や`sudo apt install hugo`によりインストール可能(ubuntu)
     - snapの方がバージョンが新しい
     - [docker](https://hub.docker.com/r/jguyomard/hugo-builder/)を利用することも可能
 
