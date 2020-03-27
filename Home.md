@@ -19,6 +19,15 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 4. masterにPull Request
 5. Merge後にmasterブランチにて`./deploy`
 
+## 翻訳ルール
+（随時更新）
+- フォーマットとして日本語と英語が混在する場合は英語の前後をスペースでは挟む
+- 英語の固有名詞は英語のまま
+
+## 用語
+- canary カナリア
+- proxy プロキシー
+
 ## 仕様メモ
 
 - Hugoを使った静的ページをgithub-pagesで公開している
