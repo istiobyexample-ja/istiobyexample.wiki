@@ -11,16 +11,22 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 
 ## 翻訳方法
 
+翻訳者の対応
+
 1. 本プロジェクトをフォークする，もしくはmasterブランチから新規ブランチを作成
-1. `./content/<article>`を翻訳。翻訳は2行目のtitleも含む
+1. [`./content/<article>`](https://github.com/istiobyexample-ja/istiobyexample/tree/master/content)を翻訳する。翻訳は2行目のtitleも含む
 1. [`./data/items.toml`](https://github.com/istiobyexample-ja/istiobyexample/blob/master/data/items.toml)から翻訳したページに対応するタイトルを修正する。これがトップページの記事リンクの文字となる
-1. 動作確認。hugoでビルドできるか，表示が崩れていないかをチェックsる。方法は大きく以下2種
+1. hugoでビルドできるか，表示が崩れていないかをチェックする。方法は大きく以下2種がある
     - `hugo server`でテストサーバを起動し，`localhost:1313`にブラウザアクセス
     - `hugo -t hugo-notepadium --minify --enableGitInfo`でビルドし，`./docs`以下を確認
 1. masterにPull Request
-1. Merge後にmasterブランチにて`./deploy`
+
+mergeした人の対応
+
+1. Merge後にmasterブランチにて`./deploy.sh`(git pushまで実行されるため注意)
 
 ## 翻訳ルール
+
 （随時更新）
 - フォーマットとして日本語と英語が混在する場合は英語の前後をスペースでは挟む
 - 英語の固有名詞は英語のまま
