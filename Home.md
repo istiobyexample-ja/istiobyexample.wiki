@@ -12,12 +12,13 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 ## 翻訳方法
 
 1. 本プロジェクトをフォークする，もしくはmasterブランチから新規ブランチを作成
-2. `./content/<article>`を翻訳。翻訳は2行目のtitleも含む
-3. 動作確認。hugoでビルドできるか，表示が崩れていないか。方法は大きく以下2種
+1. `./content/<article>`を翻訳。翻訳は2行目のtitleも含む
+1. [`./data/items.toml`](https://github.com/istiobyexample-ja/istiobyexample/blob/master/data/items.toml)から翻訳したページに対応するタイトルを修正する。これがトップページの記事リンクの文字となる
+1. 動作確認。hugoでビルドできるか，表示が崩れていないかをチェックsる。方法は大きく以下2種
     - `hugo server`でテストサーバを起動し，`localhost:1313`にブラウザアクセス
     - `hugo -t hugo-notepadium --minify --enableGitInfo`でビルドし，`./docs`以下を確認
-4. masterにPull Request
-5. Merge後にmasterブランチにて`./deploy`
+1. masterにPull Request
+1. Merge後にmasterブランチにて`./deploy`
 
 ## 翻訳ルール
 （随時更新）
