@@ -30,6 +30,7 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 （随時更新）
 - フォーマットとして日本語と英語が混在する場合は英語の前後をスペースでは挟む
 - 英語の固有名詞は英語のまま
+- リンク先の記事・ページに日本語版があれば日本語版をリンクする。ref: https://github.com/istiobyexample-ja/istiobyexample/pull/5#issuecomment-606370110
 
 ## 用語
 - canary カナリア
