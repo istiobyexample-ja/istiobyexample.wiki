@@ -21,9 +21,10 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
     - `hugo -t hugo-notepadium --minify --enableGitInfo`でビルドし，`./docs`以下を確認
 1. masterにPull Request
 
-**mergeした人の対応**
+~~**mergeした人の対応**~~
 
-1. Merge後にmasterブランチにて`./deploy.sh`(git pushまで実行されるため注意)
+~~1. Merge後にmasterブランチにて`./deploy.sh`(git pushまで実行されるため注意)~~  
+→ GitHub Actionで自動化
 
 ## 翻訳ルール
 
@@ -33,18 +34,23 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 - リンク先の記事・ページに日本語版があれば日本語版をリンクする。ref: https://github.com/istiobyexample-ja/istiobyexample/pull/5#issuecomment-606370110
 
 ## 用語
+
 - canary カナリア
 - proxy プロキシー
+- container コンテナー
 
 ## 仕様メモ
 
-- Hugoを使った静的ページをgithub-pagesで公開している
-    - `hugo -t hugo-notepadium`にて静的ページをビルド
-    - `--minify`付与でコンパクション
-    - `--enableGitInfo`付与でlastmodがcommit時の時刻となる
-- `./docs`以下がgithub-pagesで公開される内容
-    - gh-pagesはあるが使われていない模様
+- Hugoを使った静的ページをGitHub pagesで公開
+    - `-t hugo-notepadium`オプションにてテーマを設定
+    - `--minify`にてコンパクション（ja独自）
+    - `--enableGitInfo`にてlastmodとしてcommit時の時刻を設定（ja独自）
+- `gh-pages`ブランチをgithub-pagesで公開
+- ビルドおよび`gh-pages` push はgithub actionで自動実行
+    - [GitHub Pages Action](https://github.com/marketplace/actions/github-pages-action)を使用
+    - [.github/workflows/gh-pages.yml](https://github.com/istiobyexample-ja/istiobyexample/blob/master/.github/workflows/gh-pages.yml)にてワークフローを定義
 - `./config.toml`がサイト設定
-- `./content`以下が記事
-- `layout`や`assets`のファイルが`theme`にoverrideされる
+- `./content`以下が記事のソース
+- `layout`や`assets`のファイルがサイト構成
+    - hugoでビルドすると`theme`にoverrideされる
     - `layout/index.html`がトップページ
