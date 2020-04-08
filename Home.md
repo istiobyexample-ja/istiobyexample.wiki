@@ -7,13 +7,13 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 - Hugo > 0.60
     - `sudo snap install hugo`や`sudo apt install hugo`によりインストール可能(ubuntu)
     - snapの方がバージョンが新しい
-    - [docker](https://hub.docker.com/r/jguyomard/hugo-builder/)を利用することも可能
+    - [dockerイメージ](https://hub.docker.com/r/jguyomard/hugo-builder/)を利用することも可能
 
 ## 翻訳方法
 
 **翻訳者の対応**
 
-1. 本プロジェクトをフォークする，もしくはmasterブランチから新規ブランチを作成
+1. 本プロジェクトをforkもしくはmasterブランチから新規ブランチを作成
 1. [`./content/<article>`](https://github.com/istiobyexample-ja/istiobyexample/tree/master/content)を翻訳する。翻訳は2行目のtitleも含む
 1. [`./data/items.toml`](https://github.com/istiobyexample-ja/istiobyexample/blob/master/data/items.toml)から翻訳したページの`title`を修正する。これがトップページでの記事リンクタイトルとなる
 1. hugoでビルドできるか，表示が崩れていないかをチェックする。方法は大きく以下2種
@@ -24,7 +24,7 @@ This is a project to translate [askmeegs/istiobyexample](https://github.com/askm
 ~~**mergeした人の対応**~~
 
 ~~1. Merge後にmasterブランチにて`./deploy.sh`(git pushまで実行されるため注意)~~  
-→ GitHub Actionで自動化
+→ GitHub Actionで自動化したため不要
 
 ## 翻訳ルール
 
